@@ -1,4 +1,4 @@
-A spammer got through and has added pages of spam to the wiki? It happens.
+A spammer got through and has added pages of spam to wiki.creativecommons.org? It happens.
 
 To clean up quickly:
 
